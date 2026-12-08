@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+
+@theme {
+    --color-primary: #243746;
+    --color-backgrround-one: #FFFFFF;
+    --color-backgrround-two: #E5EAE7;
+    --font-primary-one: "Manrope";
+    --font-primary-two: "Inter";
+
+    /* --color-borderbottom:#E5EAE7; */
+
+}
+
+@utility nav-link {
+
+
+
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg after:block after:h-0.5 after:w-0 after:bg-primary cursor-pointer after:transition-all after:duration-300 hover:after:w-full active:after:w-full;
+}
+
+@utility btn-primary  {
+    /* btn-primary  */
+
+    @apply rounded-md bg-primary px-5 py-2.5 text-white font-medium active:bg-primary/80 hover:bg-primary/80 transition-colors duration-200 cursor-pointer
+}
+
+@utility btn-secondary {
+    /* btn-secondary   */
+
+
+    @apply rounded-md border border-primary px-5 py-2.5 font-medium text-primary active:bg-backgrround-two hover:bg-backgrround-two transition-colors duration-200 cursor-pointer;
+}
+
+@utility hover-zoom {
+    /* hover-zoom */
+
+    @apply transition-transform duration-300 active:scale-110 hover:scale-110 cursor-pointer object-cover;
+}
