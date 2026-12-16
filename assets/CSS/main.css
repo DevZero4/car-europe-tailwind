@@ -3,8 +3,14 @@
 
 @theme {
     --color-primary: #243746;
+    --color-secondary: #271900;
+    --color-border-one: #C2A77D;
+    --color-border-two: #E5EAE7;
+    --color-text-one: #53625A;
+    --color-text-two: #243746;
     --color-backgrround-one: #FFFFFF;
     --color-backgrround-two: #E5EAE7;
+    --color-backgrround-three: #F5F7F5;
     --font-primary-one: "Manrope";
     --font-primary-two: "Inter";
 

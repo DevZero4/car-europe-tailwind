@@ -38,9 +38,9 @@
 
 <body>
 
-    <header class="border-b border-backgrround-two ">
-        <div class="container mx-auto bg-backgrround-one flex justify-between items-center ">
-            <div  >
+    <header class="border-b border-backgrround-two sticky top-0 ">
+        <div class="container mx-auto bg-backgrround-one flex justify-between items-center px-4 ">
+            <div>
                 <a href="./index.html" class=" flex items-center gap-2.5 py-5.5 hover-zoom drop-shadow-lg">
 
                     <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -56,14 +56,14 @@
                             </clipPath>
                         </defs>
                     </svg>
-    
+
                     <h2 class="font-primary-one text-lg font-semibold leading-6.5 max-md:text-base">CarEurope</h2>
                 </a>
             </div>
             <nav>
-                <ul class="hidden lg:flex gap-7 font-primary-two font-semibold not-last-of-type:text-sm  ">
-                    <li class="nav-link"> 
-                        <a href="./browse_cars.html" >Browse Cars</a>
+                <ul class="hidden xl:flex gap-7 font-primary-two font-semibold not-last-of-type:text-sm  ">
+                    <li class="nav-link">
+                        <a href="./browse_cars.html">Browse Cars</a>
                     </li>
                     <li class="nav-link">
                         <a href="./new_cars.html">New Cars</a>
@@ -82,7 +82,8 @@
             <div class="flex gap-3 items-center font-primary-two ">
                 <div class="bg-[#EDF1EE] rounded-full p-1 text-xs font-primary-two  flex">
                     <button class="  hidden md:flex px-2.5 py-1 cursor-pointer ">DE</button>
-                    <button class=" px-2.5 py-1 bg-backgrround-one rounded-full max-md:bg-[#EDF1EE] cursor-pointer ">EN</button>
+                    <button
+                        class=" px-2.5 py-1 bg-backgrround-one rounded-full max-md:bg-[#EDF1EE] cursor-pointer ">EN</button>
                 </div>
                 <button class="hidden lg:flex p-2.25 border border-backgrround-two rounded-full relative btn-secondary">
                     <svg class="" width="20" height="20" viewBox="0 0 20 20" fill="none"
@@ -105,8 +106,12 @@
                         3
                     </div>
                 </button>
-                <a href="#" class="hidden lg:flex text-sm py-2.5 px-4 border border-backgrround-two rounded-full btn-secondary">Sign in</a>
-                <a href="#" class="text-sm py-2.5 px-5 bg-primary text-backgrround-one rounded-full max-md:text-xs btn-primary  ">List a car</a>
+                <a href="#"
+                    class="hidden lg:flex text-sm py-2.5 px-4 border border-backgrround-two rounded-full btn-secondary">Sign
+                    in</a>
+                <a href="#"
+                    class="text-sm py-2.5 px-5 bg-primary text-backgrround-one rounded-full max-md:text-xs btn-primary  ">List
+                    a car</a>
                 <button type="button" class="lg:hidden hover-zoom">
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"
                         stroke-linecap="round">
@@ -122,16 +127,141 @@
 
 
     <section>
-        <div class="container mx-auto grid md:grid-cols-2">
-            <div>
-                ok1
+        <div class="container  mx-auto grid lg:grid-cols-2 md:gap-10 px-4 ">
+            <div class="pt-16.75">
+                <div class="flex gap-2.5 items-center">
+                    <div
+                        class="bg-[#FFEED9] py-1 px-3 rounded-full font-primary-two font-medium text-xs text-secondary border-border-one border">
+                        <h2>
+
+                            Launching in Germany
+                        </h2>
+                    </div>
+                    <div class="font-primary-two font-medium text-xs text-text-one">
+                        <h2>
+
+                            Buy. Sell. Discover.
+                        </h2>
+                    </div>
+                </div>
+                <div class="flex my-6 font-primary-one font-extrabold text-5xl text-text-two">
+                    <h2>
+
+                        Find Your Next Drive.
+                    </h2>
+                </div>
+                <div>
+                    <p class="font-primary-two text-base text-text-one mb-6">
+                        Browse 42 000+ inspected new and used vehicles from verified dealers and
+                        private sellers across Munich, Berlin, Hamburg, and Europe.
+                    </p>
+                </div>
+                <div class="py-5 px-5 bg-backgrround-three rounded-2xl mb-15.75">
+                    <div class="flex gap-2 font-primary-two font-medium text-xs ">
+                        <button
+                            class="border border-border-two py-1.5 px-3.5 rounded-full hover:bg-text-two hover:text-backgrround-one active:scale-95 transition-all duration-200 cursor-pointer">All
+                            vehicles</button>
+                        <button
+                            class="border border-border-two py-1.5 px-3.5 rounded-full hover:bg-text-two hover:text-backgrround-one active:scale-95 transition-all duration-200 cursor-pointer">New</button>
+                        <button
+                            class="border border-border-two py-1.5 px-3.5 rounded-full hover:bg-text-two hover:text-backgrround-one active:scale-95 transition-all duration-200 cursor-pointer">Used</button>
+                        <button
+                            class="border border-border-two py-1.5 px-3.5 rounded-full hover:bg-text-two hover:text-backgrround-one active:scale-95 transition-all duration-200 cursor-pointer">Electric</button>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-3 my-4 max-sm:grid-cols-2 ">
+                        <div class="max-md:col-span-2">
+                            <h3 class="hidden md:flex font-primary-two font-medium text-xs text-text-one">Make or model
+                            </h3>
+                            <select name="Make-or-model" id="Make-or-model"
+                                class="w-full rounded-lg py-2.5 px-3 bg-backgrround-one font-primary-two font-normal text-sm border-backgrround-two border ">
+                                <option value="All makes (Porsche BMW Audi... " disabled selected>All makes (Porsche BMW
+                                    Audi...</option>
+                                <option value="porsche">porsche</option>
+                                <option value="BMW">BMW</option>
+                            </select>
+                        </div>
+                        <div>
+                            <h3 class=" hidden md:flex font-primary-two font-medium text-xs text-text-one">Max price
+                            </h3>
+                            <select name="Make-or-model" id="Make-or-model"
+                                class="w-full rounded-lg py-2.5 px-3 bg-backgrround-one font-primary-two font-normal text-sm border-backgrround-two border ">
+                                <option value="Up_to_€100_OOO">Up to €100 OOO</option>
+                                <option value="Up_to_€70_OOO">Up to €70 OOO</option>
+                                <option value="Up_to_€50_OOO">Up to €50 OOO</option>
+                            </select>
+                        </div>
+                        <div>
+                            <h3 class="hidden md:flex font-primary-two font-medium text-xs text-text-one">Postal code
+                            </h3>
+                            <input type="text" name="Postal_code" id="Postal_code"
+                                class="w-full rounded-lg py-2.5 px-3 bg-backgrround-one font-primary-two font-normal text-sm border-backgrround-two border "
+                                placeholder="B0331">
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center w-full">
+                        <div class="hidden lg:flex">
+                            <h2 class="font-primary-two font-medium text-xs text-text-one">
+
+                                1 248 verified listings available in Bavaria
+                            </h2>
+                        </div>
+                        <div class="max-lg:w-full    text-center">
+                            <button class="flex items-center gap-2 btn-primary max-lg:w-full text-center">
+                                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12.45 13.5L7.725 8.775C7.35 9.075 6.91875 9.3125 6.43125 9.4875C5.94375 9.6625 5.425 9.75 4.875 9.75C3.5125 9.75 2.35938 9.27813 1.41563 8.33438C0.471875 7.39062 0 6.2375 0 4.875C0 3.5125 0.471875 2.35938 1.41563 1.41563C2.35938 0.471875 3.5125 0 4.875 0C6.2375 0 7.39062 0.471875 8.33438 1.41563C9.27813 2.35938 9.75 3.5125 9.75 4.875C9.75 5.425 9.6625 5.94375 9.4875 6.43125C9.3125 6.91875 9.075 7.35 8.775 7.725L13.5 12.45L12.45 13.5ZM4.875 8.25C5.8125 8.25 6.60938 7.92188 7.26562 7.26562C7.92188 6.60938 8.25 5.8125 8.25 4.875C8.25 3.9375 7.92188 3.14062 7.26562 2.48438C6.60938 1.82812 5.8125 1.5 4.875 1.5C3.9375 1.5 3.14062 1.82812 2.48438 2.48438C1.82812 3.14062 1.5 3.9375 1.5 4.875C1.5 5.8125 1.82812 6.60938 2.48438 7.26562C3.14062 7.92188 3.9375 8.25 4.875 8.25Z"
+                                        fill="currentColor" />
+                                </svg>
+
+                                <h2 class="w-full">
+                                    Search 42 180 cars
+                                </h2>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
             </div>
             <div>
-                ok2 
+                <div class="lg:pt-16.75">
+                    <img src="./assets/images/images-hero/Porsche Taycan Cross Turismo driving on a scenic Bavarian alpine road.webp" alt="image-hero " class="w-full h-full">
+                </div>
+                <div class="md:flex items-center justify-between my-4">
+                    <div>
+                        <h2 class="font-primary-one font-semibold text-base text-text-two">
+                            2024 Porsche Taycan 4S Cross Turismo
+                        </h2>
+                        <p class="font-primary-two font-medium text-text-one text-xs">Electric · 11 800 km · Munich, DE</p>
+
+                    </div>
+                    <div class="flex items-center  font-primary-two font-semibold text-sm text-text-two">
+
+
+                            <a href="#" >€89 900</a>
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <g clip-path="url(#clip0_601_114)">
+                                    <path
+                                        d="M12.1313 9.75H3V8.25H12.1313L7.93125 4.05L9 3L15 9L9 15L7.93125 13.95L12.1313 9.75Z"
+                                        fill="#243746" />
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_601_114">
+                                        <rect width="18" height="18" fill="currentColor" />
+                                    </clipPath>
+                                </defs>
+                            </svg>
+
+                    </div>
+                </div>
+                
             </div>
         </div>
+
     </section>
-    <h1 class="text-6xl text-center">Home Page</h1>
+
+    <h1 class="text-6xl text-center py-10">Home Page</h1>
 
 </body>
 
