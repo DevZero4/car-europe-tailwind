@@ -25,7 +25,7 @@
     @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg after:block after:h-0.5 after:w-0 after:bg-primary cursor-pointer after:transition-all after:duration-300 hover:after:w-full active:after:w-full;
 }
 
-@utility btn-primary  {
+@utility btn-primary {
     /* btn-primary  */
 
     @apply rounded-md bg-primary px-5 py-2.5 text-white font-medium active:bg-primary/80 hover:bg-primary/80 transition-colors duration-200 cursor-pointer
@@ -42,4 +42,23 @@
     /* hover-zoom */
 
     @apply transition-transform duration-300 active:scale-110 hover:scale-110 cursor-pointer object-cover;
+}
+
+@utility card-interactive {
+
+    @apply rounded-2xl border border-backgrround-two shadow-lg transition-all duration-300 cursor-pointer hover:-translate-y-2 hover:shadow-xl hover:border-backgrround-two active:translate-y-0 active:scale-90 active:shadow-md;
+}
+
+@utility nav-link-interactive {
+
+    @apply text-text-two transition-all duration-300 py-1 px-2 hover:shadow-lg active:shadow-inner hover:underline underline-offset-4 hover:border border-text-two rounded-full;
+}
+
+@utility card-border-effect {
+
+    @apply transition-all duration-300 cursor-pointer rounded-2xl hover:shadow-lg/30 hover:border border-text-one hover:-translate-y-1 active:translate-y-0 active:scale-95 active:shadow-md;
+}
+@utility horizontal-scroll-cards{
+
+    @apply grid grid-flow-col auto-cols-[45%] gap-4 overflow-x-auto  lg:grid-flow-row lg:grid-cols-6 ;
 }
