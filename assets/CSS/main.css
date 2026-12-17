@@ -11,6 +11,8 @@
     --color-backgrround-one: #FFFFFF;
     --color-backgrround-two: #E5EAE7;
     --color-backgrround-three: #F5F7F5;
+    --color-backgrround-four:#FFEED9;
+    --color-backgrround-five:#DCF7E8;
     --font-primary-one: "Manrope";
     --font-primary-two: "Inter";
 
@@ -61,4 +63,13 @@
 @utility horizontal-scroll-cards{
 
     @apply grid grid-flow-col auto-cols-[45%] gap-4 overflow-x-auto  lg:grid-flow-row lg:grid-cols-6 ;
+}
+@utility image-bubble-gold {
+
+    @apply absolute top-3 left-3 font-primary-two font-medium text-xs bg-backgrround-four border-border-one border py-0.5 px-2.5 rounded-full;
+
+}
+@utility image-bubble-green {
+
+    @apply absolute top-3 left-3 font-primary-two font-medium text-xs bg-backgrround-five  py-0.5 px-2.5 rounded-full;
 }
