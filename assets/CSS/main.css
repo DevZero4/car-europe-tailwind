@@ -11,8 +11,8 @@
     --color-backgrround-one: #FFFFFF;
     --color-backgrround-two: #E5EAE7;
     --color-backgrround-three: #F5F7F5;
-    --color-backgrround-four:#FFEED9;
-    --color-backgrround-five:#DCF7E8;
+    --color-backgrround-four: #FFEED9;
+    --color-backgrround-five: #DCF7E8;
     --font-primary-one: "Manrope";
     --font-primary-two: "Inter";
 
@@ -43,7 +43,7 @@
 @utility hover-zoom {
     /* hover-zoom */
 
-    @apply transition-transform duration-300 active:scale-110 hover:scale-110 cursor-pointer object-cover;
+    @apply transition-all duration-300 active:scale-98 hover:scale-110 cursor-pointer object-cover;
 }
 
 @utility card-interactive {
@@ -60,16 +60,25 @@
 
     @apply transition-all duration-300 cursor-pointer rounded-2xl hover:shadow-lg/30 hover:border border-text-one hover:-translate-y-1 active:translate-y-0 active:scale-95 active:shadow-md;
 }
-@utility horizontal-scroll-cards{
 
-    @apply grid grid-flow-col auto-cols-[45%] gap-4 overflow-x-auto  lg:grid-flow-row lg:grid-cols-6 ;
+@utility horizontal-scroll-cards {
+
+    @apply grid grid-flow-col auto-cols-[45%] gap-4 overflow-x-auto lg:grid-flow-row lg:grid-cols-6;
 }
+
 @utility image-bubble-gold {
 
     @apply absolute top-3 left-3 font-primary-two font-medium text-xs bg-backgrround-four border-border-one border py-0.5 px-2.5 rounded-full;
 
 }
+
 @utility image-bubble-green {
 
-    @apply absolute top-3 left-3 font-primary-two font-medium text-xs bg-backgrround-five  py-0.5 px-2.5 rounded-full;
+    @apply absolute top-3 left-3 font-primary-two font-medium text-xs bg-backgrround-five py-0.5 px-2.5 rounded-full;
+}
+
+@utility footer-link {
+
+    @apply inline-block transition-all duration-200 active:scale-95 active:-translate-x-1 hover:font-extrabold;
+
 }
