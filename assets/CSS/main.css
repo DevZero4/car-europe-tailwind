@@ -59,6 +59,10 @@
 
     @apply font-primary-two font-semibold text-sm ;
 }
+@utility inter-600-14px-tffffff-w {
+
+    @apply font-primary-two font-semibold text-backgrround-one text-sm ;
+}
 @utility inter-500-12px-w {
 
     @apply font-primary-two font-medium text-xs ;
