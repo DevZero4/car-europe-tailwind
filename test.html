@@ -440,6 +440,230 @@ before:content-['Explore_Cars']
 >
   About Us
 </a>
+
+<div class="
+    grid
+    grid-cols-4
+    grid-rows-[200px_200px_200px]
+    [grid-template-areas:'side_head_head_head'_'side_cards_cards_cards'_'side_move_move_move']
+">
+
+    <div class="[grid-area:side]">Side Content</div>
+
+    <div class="[grid-area:head]">Head Content</div>
+
+    <div class="[grid-area:cards]">Cards Content</div>
+
+    <div class="[grid-area:move]">Move Content</div>
+
+</div>
+
+<div class="grid grid-cols-4 gap-x-8">
+
+    <!-- Sidebar -->
+    <aside class="
+        [grid-column:1]
+        [grid-row:1]
+        row-span-3
+        p-5
+        bg-backgrround-one
+        rounded-2xl
+        flex flex-col gap-6
+    ">
+
+        <!-- Filter Header -->
+        <div>
+            <div class="flex items-center justify-between pb-3 border-b border-border-two">
+
+                <div class="manrope-600-16px-t243746-w">
+                    <h3>Filters</h3>
+                </div>
+
+                <div class="inter-500-12px-t53625a nav-link-interactive">
+                    <a href="#">Reset all</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Condition -->
+        <div>
+            <div class="inter-500-12px-t243746-w">
+                <h3>Condition</h3>
+            </div>
+
+            <div class="inter-500-12px-t53625a flex items-center flex-wrap gap-2 pt-2.5">
+                <button class="btn-primary py-1.75">All</button>
+                <button class="btn-tertiary py-1.75">New</button>
+                <button class="btn-tertiary py-1.75">Used</button>
+            </div>
+        </div>
+
+        <!-- Make -->
+        <div>
+            <div class="inter-500-12px-t243746-w pb-1.5">
+                <h3>Make</h3>
+            </div>
+
+            <div class="inter-400-14px-t263238">
+                <select
+                    name="Make"
+                    id="Make"
+                    class="w-full py-1.5 px-3 rounded-lg border border-border-two"
+                >
+                    <option value="All makes" disabled selected>All makes</option>
+                    <option value="Porsche">Porsche</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Audi">Audi</option>
+                    <option value="Mercedes-Benz">Mercedes-Benz</option>
+                    <option value="Volvo">Volvo</option>
+                    <option value="Volkswagen">Volkswagen</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Price -->
+        <div>
+            <div class="inter-500-12px-t243746-w">
+                <h3>Price (€)</h3>
+            </div>
+
+            <div class="flex gap-2 max-lg:flex-col">
+                <input
+                    class="inter-400-14px-t263238 w-full py-2 px-3 border border-border-two rounded-lg"
+                    type="number"
+                    name="lowPrice"
+                    id="lowPrice"
+                    placeholder="€25 000"
+                >
+
+                <input
+                    class="inter-400-14px-t263238 w-full py-2 px-3 border border-border-two rounded-lg"
+                    type="number"
+                    name="HighPrice"
+                    id="HighPrice"
+                    placeholder="€120 000"
+                >
+            </div>
+        </div>
+
+        <!-- Powertrain -->
+        <div class="flex flex-col gap-2 cursor-pointer">
+
+            <div>
+                <label for="Powertrain">Powertrain</label>
+            </div>
+
+            <div>
+                <div class="flex gap-2.5">
+                    <input type="checkbox" name="Electric-(BEV)" id="Electric-(BEV)">
+                    <h2>Electric (BEV)</h2>
+                </div>
+
+                <div class="flex gap-2">
+                    <input type="checkbox" name="Plug-in-Hybrid" id="Plug-in-Hybrid">
+                    <h2>Plug-in Hybrid</h2>
+                </div>
+
+                <div class="flex gap-2">
+                    <input type="checkbox" name="Petrol" id="Petrol">
+                    <h2>Petrol</h2>
+                </div>
+
+                <div class="flex gap-2">
+                    <input type="checkbox" name="Diesel" id="Diesel">
+                    <h2>Diesel</h2>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Location -->
+        <div>
+            <div class="inter-500-12px-t243746-w">
+                <h3>Location & radius</h3>
+            </div>
+
+            <div class="inter-400-14px-t263238 pt-1.5">
+                <input
+                    class="w-full py-2 px-3 border border-border-two rounded-lg"
+                    type="text"
+                    name="Location"
+                    id="Location"
+                    placeholder="Munich (100 km)"
+                >
+            </div>
+        </div>
+
+        <!-- Apply Filters -->
+        <div>
+            <button class="btn-primary w-full">
+                Apply filters
+            </button>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content Grid -->
+    <main class="
+        col-span-3
+        grid
+        grid-rows-[auto_auto_auto]
+        gap-y-2
+    ">
+
+        <!-- Head / Active Filters -->
+        <div class="flex flex-wrap items-start gap-2">
+
+            <div class="h-fit rounded-full bg-backgrround-one flex items-center inter-500-12px-t243746-w gap-1.5 py-1 px-3">
+                <h4>Electric & Hybrid</h4>
+
+                <a href="#" class="cursor-pointer">
+                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0.933293 9.33332L-4.07696e-05 8.39999L3.73329 4.66666L-4.07696e-05 0.933323L0.933293 -1.0252e-05L4.66663 3.73332L8.39996 -1.0252e-05L9.33329 0.933323L5.59996 4.66666L9.33329 8.39999L8.39996 9.33332L4.66663 5.59999L0.933293 9.33332Z" fill="#53625A"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="h-fit rounded-full bg-backgrround-one flex items-center inter-500-12px-t243746-w gap-1.5 py-1 px-3">
+                <h4>€25 000 – €120 000</h4>
+
+                <a href="#" class="cursor-pointer">
+                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0.933293 9.33332L-4.07696e-05 8.39999L3.73329 4.66666L-4.07696e-05 0.933323L0.933293 -1.0252e-05L4.66663 3.73332L8.39996 -1.0252e-05L9.33329 0.933323L5.59996 4.66666L9.33329 8.39999L8.39996 9.33332L4.66663 5.59999L0.933293 9.33332Z" fill="#53625A"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="h-fit rounded-full bg-backgrround-one flex items-center inter-500-12px-t243746-w gap-1.5 py-1 px-3">
+                <h4>140-Point Inspected</h4>
+
+                <a href="#" class="cursor-pointer">
+                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0.933293 9.33332L-4.07696e-05 8.39999L3.73329 4.66666L-4.07696e-05 0.933323L0.933293 -1.0252e-05L4.66663 3.73332L8.39996 -1.0252e-05L9.33329 0.933323L5.59996 4.66666L9.33329 8.39999L8.39996 9.33332L4.66663 5.59999L0.933293 9.33332Z" fill="#53625A"/>
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- Cards -->
+        <section class="bg-backgrround-one rounded-2xl p-5">
+            Cards
+        </section>
+
+
+        <!-- Move -->
+        <section class="bg-backgrround-one rounded-2xl p-5">
+            Move
+        </section>
+
+    </main>
+
+</div>
+
 </body>
 
 </html>

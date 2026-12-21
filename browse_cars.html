@@ -154,7 +154,7 @@
                     <div class=" hidden md:block inter-500-12px-t53625a">
                         <label for="Sort-by">Sort by</label>
                     </div>
-                    <div class=" block md:hidden">
+                    <div class=" block md:hidden ">
                         <button class="flex gap-2 items-center btn-primary px-9">
                             <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -173,7 +173,8 @@
                             <h3>Filters ( <span>3</span> )</h3>
                         </button>
                     </div>
-                    <div class="inter-400-14px-t263238 px-3.5 py-2 bg-backgrround-three rounded-lg max-md:py-2.5 max-sm:px-3">
+                    <div
+                        class="inter-400-14px-t263238 px-3.5 py-2 bg-backgrround-three rounded-lg max-md:py-2.5 max-sm:px-3">
 
                         <select name="Recommended" id="Recommended">
                             <option class="" value="disablaed selected " disabled selected>Recommended</option>
@@ -187,9 +188,817 @@
             </div>
 
         </section>
-        <section class=" container-layout bg-backgrround-one">2</section>
-        <section class=" container-layout bg-backgrround-one">3</section>
-        <section class=" container-layout bg-backgrround-one">4</section>
+
+
+        <section class=" container-layout grid-rows-1 md:grid-cols-4  horizontal-scroll-cards max-md:py-6">
+            <div class="bg-backgrround-one card-border-effect ">
+
+                <div class="flex justify-between items-center p-4 ">
+                    <div>
+                        <h3 class="manrope-600-16px-t243746-w pb-0.75 ">
+                            New arrivals
+                        </h3>
+                        <p class="inter-500-12px-t53625a">
+                            184 added today
+                        </p>
+                    </div>
+                    <div>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_601_462)">
+                                <path
+                                    d="M7.16667 18.75L5.58333 16.0833L2.58333 15.4167L2.875 12.3333L0.833333 10L2.875 7.66667L2.58333 4.58333L5.58333 3.91667L7.16667 1.25L10 2.45833L12.8333 1.25L14.4167 3.91667L17.4167 4.58333L17.125 7.66667L19.1667 10L17.125 12.3333L17.4167 15.4167L14.4167 16.0833L12.8333 18.75L10 17.5417L7.16667 18.75ZM7.875 16.625L10 15.7083L12.1667 16.625L13.3333 14.625L15.625 14.0833L15.4167 11.75L16.9583 10L15.4167 8.20833L15.625 5.875L13.3333 5.375L12.125 3.375L10 4.29167L7.83333 3.375L6.66667 5.375L4.375 5.875L4.58333 8.20833L3.04167 10L4.58333 11.75L4.375 14.125L6.66667 14.625L7.875 16.625ZM10 10V10V10V10V10V10V10V10V10V10V10V10V10V10V10V10V10V10V10V10V10ZM9.125 12.9583L13.8333 8.25L12.6667 7.04167L9.125 10.5833L7.33333 8.83333L6.16667 10L9.125 12.9583Z"
+                                    fill="#243746" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_601_462">
+                                    <rect width="20" height="20" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-backgrround-one card-border-effect ">
+
+                <div class="flex justify-between items-center p-4 ">
+                    <div>
+                        <h3 class="manrope-600-16px-t243746-w pb-0.75 ">
+                            Under €45 000
+                        </h3>
+                        <p class="inter-500-12px-t53625a">
+                            412 inspected cars
+                        </p>
+                    </div>
+                    <div>
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M10 15C8.36111 15 6.90278 14.5347 5.625 13.6042C4.34722 12.6736 3.44444 11.4722 2.91667 10H0V8.33333H2.54167C2.5 8 2.48264 7.69097 2.48958 7.40625C2.49653 7.12153 2.51389 6.875 2.54167 6.66667H0V5H2.91667C3.44444 3.52778 4.34722 2.32639 5.625 1.39583C6.90278 0.465278 8.36111 0 10 0C10.9583 0 11.8646 0.170139 12.7188 0.510417C13.5729 0.850695 14.3333 1.31944 15 1.91667L13.8125 3.08333C13.2986 2.63889 12.7188 2.29167 12.0729 2.04167C11.4271 1.79167 10.7361 1.66667 10 1.66667C8.81944 1.66667 7.76389 1.97569 6.83333 2.59375C5.90278 3.21181 5.20139 4.01389 4.72917 5H10V6.66667H4.22917C4.17361 7.04167 4.15278 7.37153 4.16667 7.65625C4.18056 7.94097 4.20139 8.16667 4.22917 8.33333H10V10H4.72917C5.20139 10.9861 5.90278 11.7882 6.83333 12.4062C7.76389 13.0243 8.81944 13.3333 10 13.3333C10.7361 13.3333 11.4271 13.2083 12.0729 12.9583C12.7188 12.7083 13.2986 12.3611 13.8125 11.9167L15 13.0833C14.3333 13.6806 13.5729 14.1493 12.7188 14.4896C11.8646 14.8299 10.9583 15 10 15Z"
+                                fill="#243746" />
+                        </svg>
+
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-backgrround-one card-border-effect ">
+
+                <div class="flex justify-between items-center p-4 ">
+                    <div>
+                        <h3 class="manrope-600-16px-t243746-w pb-0.75 ">
+                            Electric (BEV)
+                        </h3>
+                        <p class="inter-500-12px-t53625a">
+                            528 zero-emission
+                        </p>
+                    </div>
+                    <div>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_601_476)">
+                                <path
+                                    d="M5 12.5V13.3333C5 13.5694 4.92014 13.7674 4.76042 13.9271C4.60069 14.0868 4.40278 14.1667 4.16667 14.1667H3.33333C3.09722 14.1667 2.89931 14.0868 2.73958 13.9271C2.57986 13.7674 2.5 13.5694 2.5 13.3333V6.66667L4.25 1.66667C4.33333 1.41667 4.48264 1.21528 4.69792 1.0625C4.91319 0.909722 5.15278 0.833333 5.41667 0.833333H14.5833C14.8472 0.833333 15.0868 0.909722 15.3021 1.0625C15.5174 1.21528 15.6667 1.41667 15.75 1.66667L17.5 6.66667V13.3333C17.5 13.5694 17.4201 13.7674 17.2604 13.9271C17.1007 14.0868 16.9028 14.1667 16.6667 14.1667H15.8333C15.5972 14.1667 15.3993 14.0868 15.2396 13.9271C15.0799 13.7674 15 13.5694 15 13.3333V12.5H5ZM4.83333 5H15.1667L14.2917 2.5H5.70833L4.83333 5ZM4.16667 6.66667V6.66667V10.8333V10.8333V6.66667ZM6.25 10C6.59722 10 6.89236 9.87847 7.13542 9.63542C7.37847 9.39236 7.5 9.09722 7.5 8.75C7.5 8.40278 7.37847 8.10764 7.13542 7.86458C6.89236 7.62153 6.59722 7.5 6.25 7.5C5.90278 7.5 5.60764 7.62153 5.36458 7.86458C5.12153 8.10764 5 8.40278 5 8.75C5 9.09722 5.12153 9.39236 5.36458 9.63542C5.60764 9.87847 5.90278 10 6.25 10ZM13.75 10C14.0972 10 14.3924 9.87847 14.6354 9.63542C14.8785 9.39236 15 9.09722 15 8.75C15 8.40278 14.8785 8.10764 14.6354 7.86458C14.3924 7.62153 14.0972 7.5 13.75 7.5C13.4028 7.5 13.1076 7.62153 12.8646 7.86458C12.6215 8.10764 12.5 8.40278 12.5 8.75C12.5 9.09722 12.6215 9.39236 12.8646 9.63542C13.1076 9.87847 13.4028 10 13.75 10ZM10.8333 19.1667L5.83333 16.6667H9.16667V15L14.1667 17.5H10.8333V19.1667ZM4.16667 10.8333H15.8333V6.66667H4.16667V10.8333Z"
+                                    fill="#789184" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_601_476">
+                                    <rect width="20" height="20" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-backgrround-one card-border-effect ">
+
+                <div class="flex justify-between items-center p-4 ">
+                    <div>
+                        <h3 class="manrope-600-16px-t243746-w pb-0.75 ">
+                            VAT deductible
+                        </h3>
+                        <p class="inter-500-12px-t53625a">
+                            690 business-ready
+                        </p>
+                    </div>
+                    <div>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_601_483)">
+                                <path
+                                    d="M5 18.3333C4.30556 18.3333 3.71528 18.0903 3.22917 17.6042C2.74306 17.1181 2.5 16.5278 2.5 15.8333V13.3333H5V1.66667L6.25 2.91667L7.5 1.66667L8.75 2.91667L10 1.66667L11.25 2.91667L12.5 1.66667L13.75 2.91667L15 1.66667L16.25 2.91667L17.5 1.66667V15.8333C17.5 16.5278 17.2569 17.1181 16.7708 17.6042C16.2847 18.0903 15.6944 18.3333 15 18.3333H5ZM15 16.6667C15.2361 16.6667 15.434 16.5868 15.5938 16.4271C15.7535 16.2674 15.8333 16.0694 15.8333 15.8333V4.16667H6.66667V13.3333H14.1667V15.8333C14.1667 16.0694 14.2465 16.2674 14.4062 16.4271C14.566 16.5868 14.7639 16.6667 15 16.6667ZM7.5 7.5V5.83333H12.5V7.5H7.5ZM7.5 10V8.33333H12.5V10H7.5ZM14.1667 7.5C13.9306 7.5 13.7326 7.42014 13.5729 7.26042C13.4132 7.10069 13.3333 6.90278 13.3333 6.66667C13.3333 6.43056 13.4132 6.23264 13.5729 6.07292C13.7326 5.91319 13.9306 5.83333 14.1667 5.83333C14.4028 5.83333 14.6007 5.91319 14.7604 6.07292C14.9201 6.23264 15 6.43056 15 6.66667C15 6.90278 14.9201 7.10069 14.7604 7.26042C14.6007 7.42014 14.4028 7.5 14.1667 7.5ZM14.1667 10C13.9306 10 13.7326 9.92014 13.5729 9.76042C13.4132 9.60069 13.3333 9.40278 13.3333 9.16667C13.3333 8.93056 13.4132 8.73264 13.5729 8.57292C13.7326 8.41319 13.9306 8.33333 14.1667 8.33333C14.4028 8.33333 14.6007 8.41319 14.7604 8.57292C14.9201 8.73264 15 8.93056 15 9.16667C15 9.40278 14.9201 9.60069 14.7604 9.76042C14.6007 9.92014 14.4028 10 14.1667 10ZM5 16.6667H12.5V15H4.16667V15.8333C4.16667 16.0694 4.24653 16.2674 4.40625 16.4271C4.56597 16.5868 4.76389 16.6667 5 16.6667ZM4.16667 16.6667C4.16667 16.6667 4.16667 16.5868 4.16667 16.4271C4.16667 16.2674 4.16667 16.0694 4.16667 15.8333V15V15V16.6667V16.6667Z"
+                                    fill="#C2A77D" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_601_483">
+                                    <rect width="20" height="20" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class=" container-layout ">
+            <!-- grid-rows-[60px_200px_200px_200px] -->
+
+
+            <!-- <div class="grid
+                        gap-y-6
+                        gap-x-8
+                        grid-cols-4
+                        grid-rows-[1fr_200px_200px_200px]
+                        
+                            
+                        [grid-template-areas:'side_head_head_head'_'side_cards_cards_cards'_'side_move_move_move'] 
+                        ">
+                <div class="[grid-area:side] p-5 bg-backgrround-one rounded-2xl  gap-6 flex flex-col ">
+                    <div>
+                        <div class="flex items-center justify-between pb-3 border-b border-border-two">
+
+                            <div class="manrope-600-16px-t243746-w">
+                                <h3>Filters</h3>
+                            </div>
+                            <div class="inter-500-12px-t53625a nav-link-interactive">
+                                <a href="#">Reset all</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="">
+                        <div class="inter-500-12px-t243746-w">
+                            <h3>Condition</h3>
+                        </div>
+                        <div class="  inter-500-12px-t53625a flex items-center flex-wrap gap-2 pt-2.5 ">
+
+                            <button class="btn-primary  py-1.75  ">All</button>
+                            <button class="btn-tertiary  py-1.75 ">New</button>
+                            <button class="btn-tertiary  py-1.75 ">Used</button>
+                        </div>
+
+
+                    </div>
+
+                    <div class="">
+
+                        <div>
+                            <div class="inter-500-12px-t243746-w pb-1.5">
+                                <h3>Make</h3>
+                            </div>
+                            <div class="inter-400-14px-t263238  ">
+                                <select name="Make" id="Make"
+                                    class=" w-full py-1.5 px-3 rounded-b-lg border border-border-two">
+                                    <option value="All makes" disabled selected>All makes</option>
+                                    <option value="Porsche">Porsche</option>
+                                    <option value="BMW">BMW</option>
+                                    <option value="Audi">Audi</option>
+                                    <option value="Mercedes-Benz">Mercedes-Benz</option>
+                                    <option value="Volvo">Volvo</option>
+                                    <option value="Volkswagen">Volkswagen</option>
+                                </select>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="">
+                        <div class="inter-500-12px-t243746-w">
+                            <h3>Price (€)</h3>
+                        </div>
+                        <div class=" flex gap-2 max-lg:flex-col  ">
+                            <input class="inter-400-14px-t263238 w-full py-2 px-3 border border-border-two rounded-lg"
+                                type="number" name="lowPrice" id="lowPrice" placeholder="€25 000 ">
+                            <input class="inter-400-14px-t263238 w-full py-2 px-3 border border-border-two rounded-lg"
+                                type="number" name="HighPrice" id="HighPrice" placeholder="€120 000">
+                        </div>
+
+
+                    </div>
+
+                    <div class=" flex flex-col gap-2 cursor-pointer">
+                        <div>
+
+                            <label for="Powertrain">Powertrain</label>
+                        </div>
+                        <div class="">
+                            <div class="flex gap-2.5">
+
+                                <input class="rounded-full border" type="checkbox" name="Electric-(BEV)"
+                                    id="Electric-(BEV)">
+                                <h2>Electric (BEV) </h2>
+                            </div>
+                            <div class="flex gap-2">
+
+                                <input type="checkbox" name="Plug-in-Hybrid" id="Plug-in-Hybrid">
+                                <h2>Plug-in Hybrid</h2>
+                            </div>
+                            <div class="flex gap-2">
+
+                                <input type="checkbox" name="Petrol" id="Petrol">
+                                <h2>Petrol</h2>
+                            </div>
+                            <div class="flex gap-2">
+
+                                <input type="checkbox" name="Diesel" id="Diesel">
+                                <h2>Diesel</h2>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="">
+                        <div class="inter-500-12px-t243746-w">
+                            <h3>Location & radius</h3>
+                        </div>
+                        <div class="inter-400-14px-t263238 pt-1.5">
+                            <input class="py-2 px-3 border border-border-two rounded-lg" type="text" name="Location"
+                                id="Location" placeholder="Munich (100 km)">
+                        </div>
+
+
+                    </div>
+                    <div class="">
+
+                        <button class="btn-primary w-full">
+                            <a href="#">Apply filters</a>
+                        </button>
+
+
+                    </div>
+                </div>
+
+                <div class="[grid-area:head]  flex gap-2  h-fit  ">
+                    <div
+                        class=" rounded-full  bg-backgrround-one flex items-center inter-500-12px-t243746-w gap-1.5 py-1 px-3">
+                        <div>
+                            <h4>Electric & Hybrid</h4>
+                        </div>
+                        <div>
+                            <a href="#" class="cursor-pointer">
+                                <svg width="10" height="10" viewBox="0 0 10 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M0.933293 9.33332L-4.07696e-05 8.39999L3.73329 4.66666L-4.07696e-05 0.933323L0.933293 -1.0252e-05L4.66663 3.73332L8.39996 -1.0252e-05L9.33329 0.933323L5.59996 4.66666L9.33329 8.39999L8.39996 9.33332L4.66663 5.59999L0.933293 9.33332Z"
+                                        fill="#53625A" />
+                                </svg>
+
+                            </a>
+                        </div>
+                    </div>
+                    <div
+                        class="   rounded-full  bg-backgrround-one flex items-center inter-500-12px-t243746-w gap-1.5 py-1 px-3">
+                        <div>
+                            <h4>€25 000 – €120 000</h4>
+                        </div>
+                        <div>
+                            <a href="#" class="cursor-pointer">
+                                <svg width="10" height="10" viewBox="0 0 10 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M0.933293 9.33332L-4.07696e-05 8.39999L3.73329 4.66666L-4.07696e-05 0.933323L0.933293 -1.0252e-05L4.66663 3.73332L8.39996 -1.0252e-05L9.33329 0.933323L5.59996 4.66666L9.33329 8.39999L8.39996 9.33332L4.66663 5.59999L0.933293 9.33332Z"
+                                        fill="#53625A" />
+                                </svg>
+
+                            </a>
+                        </div>
+                    </div>
+                    <div
+                        class="  rounded-full  bg-backgrround-one flex items-center inter-500-12px-t243746-w gap-1.5 py-1 px-3">
+                        <div>
+                            <h4>140-Point Inspected</h4>
+                        </div>
+                        <div>
+                            <a href="#" class="cursor-pointer">
+                                <svg width="10" height="10" viewBox="0 0 10 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M0.933293 9.33332L-4.07696e-05 8.39999L3.73329 4.66666L-4.07696e-05 0.933323L0.933293 -1.0252e-05L4.66663 3.73332L8.39996 -1.0252e-05L9.33329 0.933323L5.59996 4.66666L9.33329 8.39999L8.39996 9.33332L4.66663 5.59999L0.933293 9.33332Z"
+                                        fill="#53625A" />
+                                </svg>
+
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="[grid-area:cards] bg-backgrround-one ]">cards
+
+                </div>
+                <div class="[grid-area:move] bg-backgrround-one">move
+
+                </div>
+            </div> -->
+
+            <div class="grid lg:grid-cols-4  grid-cols-1 lg:gap-8 ">
+                <div class=" p-5 bg-backgrround-one rounded-2xl  gap-6 hidden lg:block">
+                    <div>
+                        <div class="flex items-center justify-between pb-3 border-b border-border-two">
+
+                            <div class="manrope-600-16px-t243746-w">
+                                <h3>Filters</h3>
+                            </div>
+                            <div class="inter-500-12px-t53625a nav-link-interactive">
+                                <a href="#">Reset all</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="">
+                        <div class="inter-500-12px-t243746-w">
+                            <h3>Condition</h3>
+                        </div>
+                        <div class="  inter-500-12px-t53625a flex items-center flex-wrap gap-2 pt-2.5 ">
+
+                            <button class="btn-primary  py-1.75  ">All</button>
+                            <button class="btn-tertiary  py-1.75 ">New</button>
+                            <button class="btn-tertiary  py-1.75 ">Used</button>
+                        </div>
+
+
+                    </div>
+
+                    <div class="">
+
+                        <div>
+                            <div class="inter-500-12px-t243746-w pb-1.5">
+                                <h3>Make</h3>
+                            </div>
+                            <div class="inter-400-14px-t263238  ">
+                                <select name="Make" id="Make"
+                                    class=" w-full py-1.5 px-3 rounded-b-lg border border-border-two">
+                                    <option value="All makes" disabled selected>All makes</option>
+                                    <option value="Porsche">Porsche</option>
+                                    <option value="BMW">BMW</option>
+                                    <option value="Audi">Audi</option>
+                                    <option value="Mercedes-Benz">Mercedes-Benz</option>
+                                    <option value="Volvo">Volvo</option>
+                                    <option value="Volkswagen">Volkswagen</option>
+                                </select>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="">
+                        <div class="inter-500-12px-t243746-w">
+                            <h3>Price (€)</h3>
+                        </div>
+                        <div class=" flex gap-2 max-lg:flex-col  ">
+                            <input class="inter-400-14px-t263238 w-full py-2 px-3 border border-border-two rounded-lg"
+                                type="number" name="lowPrice" id="lowPrice" placeholder="€25 000 ">
+                            <input class="inter-400-14px-t263238 w-full py-2 px-3 border border-border-two rounded-lg"
+                                type="number" name="HighPrice" id="HighPrice" placeholder="€120 000">
+                        </div>
+
+
+                    </div>
+
+                    <div class=" flex flex-col gap-2 cursor-pointer">
+                        <div>
+
+                            <label for="Powertrain">Powertrain</label>
+                        </div>
+                        <div class="">
+                            <div class="flex gap-2.5">
+
+                                <input class="rounded-full border" type="checkbox" name="Electric-(BEV)"
+                                    id="Electric-(BEV)">
+                                <h2>Electric (BEV) </h2>
+                            </div>
+                            <div class="flex gap-2">
+
+                                <input type="checkbox" name="Plug-in-Hybrid" id="Plug-in-Hybrid">
+                                <h2>Plug-in Hybrid</h2>
+                            </div>
+                            <div class="flex gap-2">
+
+                                <input type="checkbox" name="Petrol" id="Petrol">
+                                <h2>Petrol</h2>
+                            </div>
+                            <div class="flex gap-2">
+
+                                <input type="checkbox" name="Diesel" id="Diesel">
+                                <h2>Diesel</h2>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="">
+                        <div class="inter-500-12px-t243746-w">
+                            <h3>Location & radius</h3>
+                        </div>
+                        <div class="inter-400-14px-t263238 pt-1.5">
+                            <input class="py-2 px-3 border border-border-two rounded-lg" type="text" name="Location"
+                                id="Location" placeholder="Munich (100 km)">
+                        </div>
+
+
+                    </div>
+                    <div class="">
+
+                        <button class="btn-primary w-full">
+                            <a href="#">Apply filters</a>
+                        </button>
+
+
+                    </div>
+                </div>
+                <div class="grid col-span-3 col-start-2 h-fit gap-6 ">
+                    <div class="hidden lg:flex ">
+
+                        <div
+                            class=" rounded-full  bg-backgrround-one flex items-center inter-500-12px-t243746-w gap-1.5 py-1 px-3">
+                            <div>
+                                <h4>Electric & Hybrid</h4>
+                            </div>
+                            <div>
+                                <a href="#" class="cursor-pointer">
+                                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.933293 9.33332L-4.07696e-05 8.39999L3.73329 4.66666L-4.07696e-05 0.933323L0.933293 -1.0252e-05L4.66663 3.73332L8.39996 -1.0252e-05L9.33329 0.933323L5.59996 4.66666L9.33329 8.39999L8.39996 9.33332L4.66663 5.59999L0.933293 9.33332Z"
+                                            fill="#53625A" />
+                                    </svg>
+
+                                </a>
+                            </div>
+                        </div>
+                        <div
+                            class="   rounded-full  bg-backgrround-one flex items-center inter-500-12px-t243746-w gap-1.5 py-1 px-3">
+                            <div>
+                                <h4>€25 000 – €120 000</h4>
+                            </div>
+                            <div>
+                                <a href="#" class="cursor-pointer">
+                                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.933293 9.33332L-4.07696e-05 8.39999L3.73329 4.66666L-4.07696e-05 0.933323L0.933293 -1.0252e-05L4.66663 3.73332L8.39996 -1.0252e-05L9.33329 0.933323L5.59996 4.66666L9.33329 8.39999L8.39996 9.33332L4.66663 5.59999L0.933293 9.33332Z"
+                                            fill="#53625A" />
+                                    </svg>
+
+                                </a>
+                            </div>
+                        </div>
+                        <div
+                            class="  rounded-full  bg-backgrround-one flex items-center inter-500-12px-t243746-w gap-1.5 py-1 px-3">
+                            <div>
+                                <h4>140-Point Inspected</h4>
+                            </div>
+                            <div>
+                                <a href="#" class="cursor-pointer">
+                                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.933293 9.33332L-4.07696e-05 8.39999L3.73329 4.66666L-4.07696e-05 0.933323L0.933293 -1.0252e-05L4.66663 3.73332L8.39996 -1.0252e-05L9.33329 0.933323L5.59996 4.66666L9.33329 8.39999L8.39996 9.33332L4.66663 5.59999L0.933293 9.33332Z"
+                                            fill="#53625A" />
+                                    </svg>
+
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="pt-6 horizontal-scroll-cards auto-cols-[100%] gap-6 min-2xl:grid-cols-3 min-lg:grid-cols-2  ">
+
+                        <div class="bg-backgrround-one p-6 rounded-2xl  card-border-effect border border-border-two ">
+                            <div class="relative ">
+                                <img class="w-full rounded-2xl"
+                                    src="./assets/images/image section Featured vehicles/2024 BMW i4 eDrive40.png"
+                                    alt="image Car One">
+                                <h3 class="image-bubble-gold">Featured</h3>
+                            </div>
+                            <div class="py-4">
+                                <h2 class="pb-1 font-primary-one font-semibold text-lg text-primary">2024 BMW i4
+                                    eDrive40
+                                </h2>
+                                <p class="font-primary-two font-medium text-base text-text-one">Electric · 9 200 km ·
+                                    250 kW
+                                    (340 hp)</p>
+                            </div>
+                            <div class="flex justify-between border-t pt-3 ">
+                                <div>
+                                    <h2 class="font-primary-one font-semibold text-base text-primary">
+                                        €54 500
+                                    </h2>
+                                </div>
+                                <div>
+                                    <p class="font-primary-two font-medium text-xs text-text-one">
+                                        Munich, DE
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-backgrround-one p-6 rounded-2xl  card-border-effect border border-border-two ">
+                            <div class="relative">
+                                <img class="w-full rounded-2xl "
+                                    src="./assets/images/image section Featured vehicles/2023 Volvo V60 Recharge.webp"
+                                    alt="image Car One">
+                                <h3 class="image-bubble-green">Inspected</h3>
+                            </div>
+                            <div class="py-4">
+                                <h2 class="pb-1 font-primary-one font-semibold text-lg text-primary">2023 Volvo V60
+                                    Recharge
+                                    T6</h2>
+                                <p class="font-primary-two font-medium text-base text-text-one">Plug-in Hybrid · 24 100
+                                    km ·
+                                    257 kW (350 hp)</p>
+                            </div>
+                            <div class="flex justify-between border-t pt-3 ">
+                                <div>
+                                    <h2 class="font-primary-one font-semibold text-base text-primary">
+                                        €46 800
+                                    </h2>
+                                </div>
+                                <div>
+                                    <p class="font-primary-two font-medium text-xs text-text-one">
+                                        Hamburg, DE
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-backgrround-one p-6 rounded-2xl  card-border-effect border border-border-two ">
+                            <div class="relative">
+                                <img class="w-full rounded-2xl"
+                                    src="./assets/images/image section Featured vehicles/2023 Audi e-tron GT quattro.webp"
+                                    alt="image Car One">
+                                <h3 class="image-bubble-gold">Featured</h3>
+                            </div>
+                            <div class="py-4">
+                                <h2 class="pb-1 font-primary-one font-semibold text-lg text-primary">2023 Audi e-tron GT
+                                    quattro</h2>
+                                <p class="font-primary-two font-medium text-base text-text-one">Electric · 14 600 km ·
+                                    350
+                                    kW (476 hp)</p>
+                            </div>
+                            <div class="flex justify-between border-t pt-3 ">
+                                <div>
+                                    <h2 class="font-primary-one font-semibold text-base text-primary">
+                                        €78 400
+                                    </h2>
+                                </div>
+                                <div>
+                                    <p class="font-primary-two font-medium text-xs text-text-one">
+                                        Stuttgart, DE
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-backgrround-one p-6 rounded-2xl  card-border-effect border border-border-two ">
+                            <div class="relative">
+                                <img class="w-full rounded-2xl"
+                                    src="./assets/images/image section Featured vehicles/2024 Mercedes-Benz EQE 350+.webp"
+                                    alt="image Car One">
+                                <h3 class="image-bubble-green">Inspected</h3>
+                            </div>
+                            <div class="py-4">
+                                <h2 class="pb-1 font-primary-one font-semibold text-lg text-primary">2024 Mercedes-Benz
+                                    EQE
+                                    350+
+                                </h2>
+                                <p class="font-primary-two font-medium text-base text-text-one">Electric · 6 400 km ·
+                                    215 kW
+                                    (292 hp)</p>
+                            </div>
+                            <div class="flex justify-between border-t pt-3 ">
+                                <div>
+                                    <h2 class="font-primary-one font-semibold text-base text-primary">
+                                        €64 900
+                                    </h2>
+                                </div>
+                                <div>
+                                    <p class="font-primary-two font-medium text-xs text-text-one">
+                                        Frankfurt, DE
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-backgrround-one p-6 rounded-2xl  card-border-effect border border-border-two ">
+                            <div class="relative">
+                                <img class="w-full rounded-2xl"
+                                    src="./assets/images/image section Featured vehicles/2023 Volkswagen ID.4 Pro Performance.webp"
+                                    alt="image Car">
+                                <h3 class="image-bubble-green">Inspected</h3>
+
+                            </div>
+                            <div class="py-4">
+                                <h2 class="pb-1 font-primary-one font-semibold text-lg text-primary">2023 Volkswagen
+                                    ID.4
+                                    Pro
+                                </h2>
+                                <p class="font-primary-two font-medium text-base text-text-one">Electric · 19 300 km ·
+                                    150
+                                    kW (204 hp)
+                                </p>
+                            </div>
+                            <div class="flex justify-between border-t pt-3 ">
+                                <div>
+                                    <h2 class="font-primary-one font-semibold text-base text-primary">
+                                        €36 200
+                                    </h2>
+                                </div>
+                                <div>
+                                    <p class="font-primary-two font-medium text-xs text-text-one">
+                                        Berlin, DE
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-backgrround-one p-6 rounded-2xl  card-border-effect border border-border-two ">
+                            <div class="relative">
+                                <img class="w-full"
+                                    src="./assets/images/image section Featured vehicles/2022 Porsche 911 Carrera.webp"
+                                    alt="image Car One">
+                                <h3 class="image-bubble-gold">Featured</h3>
+
+                            </div>
+                            <div class="py-4">
+                                <h2 class="pb-1 font-primary-one font-semibold text-lg text-primary">2022 Porsche 911
+                                    Carrera
+                                </h2>
+                                <p class="font-primary-two font-medium text-base text-text-one">Petrol · 16 800 km · 283
+                                    kW
+                                    (385 hp)
+                                </p>
+                            </div>
+                            <div class="flex justify-between border-t pt-3 ">
+                                <div>
+                                    <h2 class="font-primary-one font-semibold text-base text-primary">
+                                        €112 900
+                                    </h2>
+                                </div>
+                                <div>
+                                    <p class="font-primary-two font-medium text-xs text-text-one">
+                                        Düsseldorf, DE
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between">
+                        <div>
+                            <button
+                                class="flex items-center gap-1.5 btn-tertiary border-border-two border bg-backgrround-one  py-2 px-4">
+
+                                <div>
+                                    <svg width="6" height="9" viewBox="0 0 6 9" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M4.5 9L0 4.5L4.5 0L5.55 1.05L2.1 4.5L5.55 7.95L4.5 9Z"
+                                            fill="#53625A" />
+                                    </svg>
+
+                                </div>
+                                <div>
+                                    Previous
+                                </div>
+                            </button>
+                        </div>
+                        <div class="hidden lg:flex items-center gap-1.5 ">
+                            <button class="btn-primary rounded-full py-2 p-3.25">1</button>
+                            <button
+                                class="btn-secondary rounded-full py-2 p-3.25 border-border-two border bg-backgrround-one">2</button>
+                            <button
+                                class="btn-secondary rounded-full py-2 p-3.25 border-border-two border bg-backgrround-one">3</button>
+                            <div>....</div>
+                            <button
+                                class="btn-secondary rounded-full py-2 p-3.25 border-border-two border bg-backgrround-one">101</button>
+
+                        </div>
+                        <div class=" lg:hidden flex items-center ">
+
+                            <div class="flex items-center">
+                                <div class="inter-500-12px-t243746-w ">Page <span>1</span> of <span>101</span></div>
+                            </div>
+                        </div>
+                        <div>
+                            <button
+                                class="flex items-center gap-1.5 btn-tertiary border-border-two border bg-backgrround-one  py-2 px-4">
+
+                                <div>
+                                    Next
+                                </div>
+                                <div>
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <g clip-path="url(#clip0_601_680)">
+                                            <path d="M9.45 9L6 5.55L7.05 4.5L11.55 9L7.05 13.5L6 12.45L9.45 9Z"
+                                                fill="#243746" />
+                                        </g>
+                                        <defs>
+                                            <clipPath id="clip0_601_680">
+                                                <rect width="18" height="18" fill="white" />
+                                            </clipPath>
+                                        </defs>
+                                    </svg>
+
+
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class=" container-layout ">
+            <div >
+                <div class=" horizontal-scroll-cards lg:grid-cols-3 auto-cols-[100%] gap-6 max-md:py-6  ">
+
+                    <div class="bg-backgrround-one flex p-6 gap-4 rounded-2xl">
+                        <div>
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="40" height="40" rx="12" fill="#DCF7E8" />
+                                <g clip-path="url(#clip0_601_684)">
+                                    <path
+                                        d="M19.0375 23.2542L24.2167 18.075L22.9104 16.7688L19.0375 20.6417L17.1125 18.7167L15.8063 20.0229L19.0375 23.2542ZM20 29.1667C17.8764 28.6319 16.1233 27.4135 14.7406 25.5115C13.358 23.6094 12.6667 21.4972 12.6667 19.175V13.5833L20 10.8333L27.3333 13.5833V19.175C27.3333 21.4972 26.642 23.6094 25.2594 25.5115C23.8767 27.4135 22.1236 28.6319 20 29.1667ZM20 27.2417C21.5889 26.7375 22.9028 25.7292 23.9417 24.2167C24.9806 22.7042 25.5 21.0236 25.5 19.175V14.8438L20 12.7812L14.5 14.8438V19.175C14.5 21.0236 15.0194 22.7042 16.0583 24.2167C17.0972 25.7292 18.4111 26.7375 20 27.2417ZM20 20V20V20V20V20V20V20V20V20Z"
+                                        fill="#082017" />
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_601_684">
+                                        <rect width="22" height="22" fill="white" transform="translate(9 9)" />
+                                    </clipPath>
+                                </defs>
+                            </svg>
+    
+                        </div>
+                        <div>
+                            <h2 class="manrope-600-16px-t243746-w">
+                                140-Point Inspection
+                            </h2>
+                            <p class="inter-500-12px-t53625a">
+                                Every vehicle passes mechanical, paint-
+                                depth, and EV battery diagnostics.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-backgrround-one flex p-6 gap-4 rounded-2xl">
+                        <div>
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="40" height="40" rx="12" fill="#EDF1EE" />
+                                <g clip-path="url(#clip0_601_693)">
+                                    <path
+                                        d="M14.5 27.3333C13.7361 27.3333 13.0868 27.066 12.5521 26.5312C12.0174 25.9965 11.75 25.3472 11.75 24.5833H9.91667V14.5C9.91667 13.9958 10.0962 13.5642 10.4552 13.2052C10.8142 12.8462 11.2458 12.6667 11.75 12.6667H24.5833V16.3333H27.3333L30.0833 20V24.5833H28.25C28.25 25.3472 27.9826 25.9965 27.4479 26.5312C26.9132 27.066 26.2639 27.3333 25.5 27.3333C24.7361 27.3333 24.0868 27.066 23.5521 26.5312C23.0174 25.9965 22.75 25.3472 22.75 24.5833H17.25C17.25 25.3472 16.9826 25.9965 16.4479 26.5312C15.9132 27.066 15.2639 27.3333 14.5 27.3333ZM14.5 25.5C14.7597 25.5 14.9774 25.4122 15.1531 25.2365C15.3288 25.0608 15.4167 24.8431 15.4167 24.5833C15.4167 24.3236 15.3288 24.1059 15.1531 23.9302C14.9774 23.7545 14.7597 23.6667 14.5 23.6667C14.2403 23.6667 14.0226 23.7545 13.8469 23.9302C13.6712 24.1059 13.5833 24.3236 13.5833 24.5833C13.5833 24.8431 13.6712 25.0608 13.8469 25.2365C14.0226 25.4122 14.2403 25.5 14.5 25.5ZM11.75 22.75H12.4833C12.7431 22.475 13.041 22.2535 13.3771 22.0854C13.7132 21.9174 14.0875 21.8333 14.5 21.8333C14.9125 21.8333 15.2868 21.9174 15.6229 22.0854C15.959 22.2535 16.2569 22.475 16.5167 22.75H22.75V14.5H11.75V14.5V14.5V22.75ZM25.5 25.5C25.7597 25.5 25.9774 25.4122 26.1531 25.2365C26.3288 25.0608 26.4167 24.8431 26.4167 24.5833C26.4167 24.3236 26.3288 24.1059 26.1531 23.9302C25.9774 23.7545 25.7597 23.6667 25.5 23.6667C25.2403 23.6667 25.0226 23.7545 24.8469 23.9302C24.6712 24.1059 24.5833 24.3236 24.5833 24.5833C24.5833 24.8431 24.6712 25.0608 24.8469 25.2365C25.0226 25.4122 25.2403 25.5 25.5 25.5ZM24.5833 20.9167H28.4792L26.4167 18.1667H24.5833V20.9167ZM17.25 18.625V18.625V18.625V18.625V18.625V18.625V18.625V18.625V18.625V18.625V18.625V18.625Z"
+                                        fill="#243746" />
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_601_693">
+                                        <rect width="22" height="22" fill="white" transform="translate(9 9)" />
+                                    </clipPath>
+                                </defs>
+                            </svg>
+    
+                        </div>
+                        <div>
+                            <h2 class="manrope-600-16px-t243746-w">
+                                Insured German Delivery
+                            </h2>
+                            <p class="inter-500-12px-t53625a">
+                                Delivered to Munich, Berlin, Hamburg, or any
+                                European address in 3–5 days.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-backgrround-one flex p-6 gap-4 rounded-2xl">
+                        <div>
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="40" height="40" rx="12" fill="#FFEED9" />
+                                <g clip-path="url(#clip0_601_702)">
+                                    <path
+                                        d="M16.3333 25.5H17.7083V23.6667H19.5417V22.2917H17.7083V20.4583H16.3333V22.2917H14.5V23.6667H16.3333V25.5ZM20.9167 24.8125H25.5V23.4375H20.9167V24.8125ZM20.9167 22.5208H25.5V21.1458H20.9167V22.5208ZM21.925 19.0375L23.2083 17.7542L24.4917 19.0375L25.4542 18.075L24.1708 16.7458L25.4542 15.4625L24.4917 14.5L23.2083 15.7833L21.925 14.5L20.9625 15.4625L22.2458 16.7458L20.9625 18.075L21.925 19.0375ZM14.7292 17.4333H19.3125V16.0583H14.7292V17.4333ZM13.5833 28.25C13.0792 28.25 12.6476 28.0705 12.2885 27.7115C11.9295 27.3524 11.75 26.9208 11.75 26.4167V13.5833C11.75 13.0792 11.9295 12.6476 12.2885 12.2885C12.6476 11.9295 13.0792 11.75 13.5833 11.75H26.4167C26.9208 11.75 27.3524 11.9295 27.7115 12.2885C28.0705 12.6476 28.25 13.0792 28.25 13.5833V26.4167C28.25 26.9208 28.0705 27.3524 27.7115 27.7115C27.3524 28.0705 26.9208 28.25 26.4167 28.25H13.5833ZM13.5833 26.4167H26.4167V26.4167V26.4167V13.5833V13.5833V13.5833H13.5833V13.5833V13.5833V26.4167V26.4167V26.4167ZM13.5833 13.5833V13.5833V13.5833V13.5833V26.4167V26.4167V26.4167V26.4167V26.4167V26.4167V13.5833V13.5833V13.5833Z"
+                                        fill="#271900" />
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_601_702">
+                                        <rect width="22" height="22" fill="white" transform="translate(9 9)" />
+                                    </clipPath>
+                                </defs>
+                            </svg>
+    
+                        </div>
+                        <div>
+                            <h2 class="manrope-600-16px-t243746-w">
+                                Flexible Financing
+                            </h2>
+                            <p class="inter-500-12px-t53625a">
+                                Compare transparent monthly rates from
+                                4.49% APR with zero hidden fees.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
         <section class=" container-layout bg-backgrround-one">5</section>
     </main>
 
