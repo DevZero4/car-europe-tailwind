@@ -21,20 +21,22 @@
     /* --color-borderbottom:#E5EAE7; */
 
 }
+
 /*?               --<< THE PART HEADER >>--( Home Page )              */
 
 @utility the-header {
 
-    @apply border-b border-backgrround-two sticky top-0 z-50 ;
+    @apply border-b border-backgrround-two sticky top-0 z-50;
 }
 
 @utility div-logo-navigation-actions {
 
-    @apply container-layout bg-backgrround-one flex justify-between items-center ;
+    @apply container-layout bg-backgrround-one flex justify-between items-center;
 }
+
 @utility div-logo-a {
 
-    @apply flex items-center gap-2.5 py-5.5 hover-zoom drop-shadow-lg ;
+    @apply flex items-center gap-2.5 py-5.5 hover-zoom drop-shadow-lg;
 }
 
 
@@ -42,63 +44,73 @@
 
 /*?------------------------------------------------------*/
 @utility manrope-600-18px-w {
-    
-    @apply font-primary-one font-semibold text-lg ;
+
+    @apply font-primary-one font-semibold text-lg;
 }
+
 @utility manrope-600-18px-w-t243746 {
-    
-    @apply font-primary-one font-semibold text-lg text-text-two ;
+
+    @apply font-primary-one font-semibold text-lg text-text-two;
 }
 
 @utility manrope-600-16px-w {
-    
-    @apply font-primary-one font-semibold text-base ;
+
+    @apply font-primary-one font-semibold text-base;
 }
+
 @utility manrope-600-16px-t243746-w {
-    
-    @apply font-primary-one font-semibold text-base text-text-two ;
+
+    @apply font-primary-one font-semibold text-base text-text-two;
 }
 
 @utility inter-600-14px-w {
 
-    @apply font-primary-two font-semibold text-sm ;
+    @apply font-primary-two font-semibold text-sm;
 }
+
 @utility inter-600-14px-tffffff-w {
 
-    @apply font-primary-two font-semibold text-backgrround-one text-sm ;
+    @apply font-primary-two font-semibold text-backgrround-one text-sm;
 }
+
 @utility inter-500-12px-w {
 
-    @apply font-primary-two font-medium text-xs ;
+    @apply font-primary-two font-medium text-xs;
 }
+
 @utility inter-500-12px-t243746-w {
 
-    @apply font-primary-two font-medium text-xs text-text-two ;
+    @apply font-primary-two font-medium text-xs text-text-two;
 }
+
 @utility manrope-700-32px-t243746 {
-    
-    @apply font-primary-one font-bold text-4xl text-text-two ;
+
+    @apply font-primary-one font-bold text-4xl text-text-two;
 }
+
 @utility manrope-700-24px-t243746 {
-    
-    @apply font-primary-one font-bold text-2xl text-text-two ;
+
+    @apply font-primary-one font-bold text-2xl text-text-two;
 }
+
 @utility inter-400-14px-t53625a {
 
-    @apply font-primary-two font-normal text-sm text-text-one ;
+    @apply font-primary-two font-normal text-sm text-text-one;
 }
+
 @utility inter-500-12px-t53625a {
 
-    @apply font-primary-two font-medium text-xs text-text-one ;
+    @apply font-primary-two font-medium text-xs text-text-one;
 }
+
 @utility inter-400-14px-t263238 {
 
-    @apply font-primary-two font-normal text-sm text-text-three ;
+    @apply font-primary-two font-normal text-sm text-text-three;
 }
 
 @utility container-layout {
 
-    @apply container mx-auto px-4 ;
+    @apply container mx-auto px-4;
 }
 
 
@@ -106,6 +118,12 @@
 
 
     @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg after:block after:h-0.5 after:w-0 after:bg-primary cursor-pointer after:transition-all after:duration-300 hover:after:w-full active:after:w-full;
+}
+
+@utility nav-selected {
+
+
+    @apply relative block -translate-y-1 shadow-lg after:block after:h-0.5 after:bg-primary ;
 }
 
 @utility btn-primary {
@@ -120,6 +138,7 @@
 
     @apply rounded-md border active:scale-95 border-primary px-5 py-2.5 font-medium text-primary active:bg-backgrround-two hover:bg-backgrround-two transition-colors duration-200 cursor-pointer;
 }
+
 @utility btn-tertiary {
     /* btn-secondary   */
 
@@ -144,12 +163,12 @@
 
 @utility card-border-effect {
 
-    @apply transition-all duration-300 cursor-pointer rounded-2xl hover:shadow-lg/30 hover:border border-text-one hover:-translate-y-1 active:translate-y-0 active:scale-95 active:shadow-md ;
+    @apply transition-all duration-300 cursor-pointer rounded-2xl hover:shadow-lg/30 hover:border border-text-one hover:-translate-y-1 active:translate-y-0 active:scale-95 active:shadow-md;
 }
 
 @utility horizontal-scroll-cards {
 
-    @apply  grid grid-flow-col auto-cols-[47%] gap-4 overflow-x-auto lg:grid-flow-row lg:grid-cols-6;
+    @apply grid grid-flow-col auto-cols-[47%] gap-4 overflow-x-auto lg:grid-flow-row lg:grid-cols-6;
 }
 
 @utility image-bubble-gold {
@@ -168,4 +187,3 @@
     @apply inline-block transition-all duration-200 active:scale-95 active:-translate-x-1 hover:font-extrabold;
 
 }
-
