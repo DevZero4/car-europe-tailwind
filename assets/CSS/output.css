@@ -9,6 +9,7 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-red-500: oklch(63.7% 0.237 25.331);
+    --color-amber-300: oklch(87.9% 0.169 91.605);
     --color-blue-600: oklch(54.6% 0.245 262.881);
     --color-gray-500: oklch(55.1% 0.027 264.364);
     --color-white: #fff;
@@ -359,6 +360,9 @@
       max-width: 96rem;
     }
   }
+  .mx-4 {
+    margin-inline: calc(var(--spacing) * 4);
+  }
   .mx-5 {
     margin-inline: calc(var(--spacing) * 5);
   }
@@ -388,6 +392,9 @@
   }
   .mb-3 {
     margin-bottom: calc(var(--spacing) * 3);
+  }
+  .mb-5 {
+    margin-bottom: calc(var(--spacing) * 5);
   }
   .mb-6 {
     margin-bottom: calc(var(--spacing) * 6);
@@ -854,12 +861,6 @@
   .flex-wrap {
     flex-wrap: wrap;
   }
-  .content-end {
-    align-content: flex-end;
-  }
-  .content-start {
-    align-content: flex-start;
-  }
   .items-center {
     align-items: center;
   }
@@ -868,12 +869,6 @@
   }
   .justify-between {
     justify-content: space-between;
-  }
-  .justify-end {
-    justify-content: flex-end;
-  }
-  .justify-start {
-    justify-content: flex-start;
   }
   .gap-1 {
     gap: var(--spacing);
@@ -1003,8 +998,14 @@
   .border-text-two {
     border-color: var(--color-text-two);
   }
+  .border-b-backgrround-two {
+    border-bottom-color: var(--color-backgrround-two);
+  }
   .bg-\[\#142B4A\] {
     background-color: #142B4A;
+  }
+  .bg-amber-300 {
+    background-color: var(--color-amber-300);
   }
   .bg-backgrround-five {
     background-color: var(--color-backgrround-five);
@@ -1135,9 +1136,6 @@
   .pt-3 {
     padding-top: calc(var(--spacing) * 3);
   }
-  .pt-5 {
-    padding-top: calc(var(--spacing) * 5);
-  }
   .pt-6 {
     padding-top: calc(var(--spacing) * 6);
   }
@@ -1213,6 +1211,14 @@
     font-family: var(--font-primary-one);
     font-size: var(--text-base);
     line-height: var(--tw-leading, var(--text-base--line-height));
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-two);
+  }
+  .manrope-600-18px-w-t243746 {
+    font-family: var(--font-primary-one);
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
     color: var(--color-text-two);
@@ -1408,8 +1414,9 @@
     --tw-ease: var(--ease-out);
     transition-timing-function: var(--ease-out);
   }
-  .contain-strict {
-    contain: strict;
+  .contain-layout {
+    --tw-contain-layout: layout;
+    contain: var(--tw-contain-size, ) var(--tw-contain-layout, ) var(--tw-contain-paint, ) var(--tw-contain-style, );
   }
   .\[grid-area\:cards\] {
     grid-area: cards;
@@ -1639,23 +1646,17 @@
     .max-md\:col-span-2 {
       grid-column: span 2 / span 2;
     }
-    .max-md\:flex {
-      display: flex;
-    }
-    .max-md\:grid-cols-2 {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
     .max-md\:flex-col {
       flex-direction: column;
     }
     .max-md\:justify-center {
       justify-content: center;
     }
-    .max-md\:justify-end {
-      justify-content: flex-end;
-    }
     .max-md\:bg-backgrround-six {
       background-color: var(--color-backgrround-six);
+    }
+    .max-md\:bg-backgrround-three {
+      background-color: var(--color-backgrround-three);
     }
     .max-md\:py-2\.5 {
       padding-block: calc(var(--spacing) * 2.5);
@@ -1690,6 +1691,9 @@
     }
     .max-sm\:bg-backgrround-one {
       background-color: var(--color-backgrround-one);
+    }
+    .max-sm\:bg-backgrround-three {
+      background-color: var(--color-backgrround-three);
     }
     .max-sm\:bg-backgrround-two {
       background-color: var(--color-backgrround-two);
@@ -1737,11 +1741,11 @@
     .md\:grid-cols-6 {
       grid-template-columns: repeat(6, minmax(0, 1fr));
     }
-    .min-md\:grid-cols-2 {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
     .md\:gap-10 {
       gap: calc(var(--spacing) * 10);
+    }
+    .md\:bg-backgrround-three {
+      background-color: var(--color-backgrround-three);
     }
     .md\:p-8 {
       padding: calc(var(--spacing) * 8);
@@ -1749,9 +1753,19 @@
     .md\:py-14 {
       padding-block: calc(var(--spacing) * 14);
     }
+    .md\:pb-6 {
+      padding-bottom: calc(var(--spacing) * 6);
+    }
     .md\:before\:content-\[\'Browse_All_Cars\'\]::before {
       --tw-content: 'Browse All Cars';
       content: var(--tw-content);
+    }
+  }
+  @media (width < 48rem) {
+    @media (width >= 48rem) {
+      .max-md\:md\:bg-backgrround-three {
+        background-color: var(--color-backgrround-three);
+      }
     }
   }
   @media (width >= 64rem) {
@@ -1778,9 +1792,6 @@
     }
     .min-lg\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .min-lg\:grid-cols-3 {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
     .lg\:items-center {
       align-items: center;
@@ -2014,6 +2025,22 @@
   syntax: "*";
   inherits: false;
 }
+@property --tw-contain-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contain-layout {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contain-paint {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contain-style {
+  syntax: "*";
+  inherits: false;
+}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
@@ -2061,6 +2088,10 @@
       --tw-skew-y: initial;
       --tw-outline-style: solid;
       --tw-ease: initial;
+      --tw-contain-size: initial;
+      --tw-contain-layout: initial;
+      --tw-contain-paint: initial;
+      --tw-contain-style: initial;
     }
   }
 }

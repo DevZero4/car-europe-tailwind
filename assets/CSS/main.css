@@ -45,6 +45,10 @@
     
     @apply font-primary-one font-semibold text-lg ;
 }
+@utility manrope-600-18px-w-t243746 {
+    
+    @apply font-primary-one font-semibold text-lg text-text-two ;
+}
 
 @utility manrope-600-16px-w {
     
