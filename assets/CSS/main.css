@@ -77,6 +77,10 @@
 
     @apply font-primary-two font-semibold text-backgrround-one text-sm;
 }
+@utility inter-500-14px-tffffff-w {
+
+    @apply font-primary-two font-medium text-backgrround-one text-sm;
+}
 
 @utility inter-500-12px-w {
 
@@ -134,6 +138,10 @@
     @apply container mx-auto px-4;
 }
 
+@utility input-wrapper {
+    
+    @apply rounded-lg w-full inter-400-14px-t263238 py-2.5 px-3 bg-backgrround-three border-full-E5EAE7-w;
+}
 
 @utility nav-link {
 
