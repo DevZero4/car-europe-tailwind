@@ -6,10 +6,12 @@
     --color-secondary: #271900;
     --color-border-one: #C2A77D;
     --color-border-two: #E5EAE7;
+    --color-border-three: #F5F7F5;
     --color-text-one: #53625A;
     --color-text-two: #243746;
     --color-text-three: #263238;
     --color-text-four: #6B7280;
+    --color-text-five: #082017;
     --color-backgrround-one: #FFFFFF;
     --color-backgrround-two: #E5EAE7;
     --color-backgrround-three: #F5F7F5;
@@ -101,6 +103,10 @@
     @apply font-primary-one font-bold text-4xl text-text-two;
 }
 
+@utility manrope-700-30px-t243746 {
+
+    @apply font-primary-one font-bold text-3xl text-text-two;
+}
 @utility manrope-700-24px-t243746 {
 
     @apply font-primary-one font-bold text-2xl text-text-two;
@@ -118,6 +124,11 @@
 @utility inter-500-12px-t53625a {
 
     @apply font-primary-two font-medium text-xs text-text-one;
+}
+
+@utility inter-500-12px-t082017 {
+
+    @apply font-primary-two font-medium text-xs text-text-five;
 }
 @utility inter-500-14px-t53625a {
 
