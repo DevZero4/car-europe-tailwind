@@ -12,6 +12,7 @@
     --color-text-three: #263238;
     --color-text-four: #6B7280;
     --color-text-five: #082017;
+    --color-text-six: #718078;
     --color-backgrround-one: #FFFFFF;
     --color-backgrround-two: #E5EAE7;
     --color-backgrround-three: #F5F7F5;
@@ -142,6 +143,10 @@
 @utility inter-400-14px-t687280-m {
 
     @apply font-primary-two font-normal text-sm text-text-four;
+}
+@utility inter-400-14px-t718078  {
+
+    @apply font-primary-two font-normal text-sm text-text-six;
 }
 
 @utility container-layout {
